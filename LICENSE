@@ -1,0 +1,71 @@
+LittleDoor Commercial License
+Version 1.0
+
+Copyright (c) 2026 Mutiyim. All rights reserved.
+Licensor: Mutiyim (https://github.com/mutiyim)
+Licensing inquiries: https://github.com/mutiyim/LittleDoor/issues
+Please do not post personal information or purchase details publicly.
+
+1. Scope and ownership
+
+This license covers LittleDoor releases distributed by Mutiyim with these terms
+after version 0.7.0. It also governs new proprietary material in the source
+repository. Mutiyim and the respective rights holders retain ownership.
+You receive a non-exclusive right to use the compiled application as set
+out below. No right to obtain, use or publish proprietary source code is
+granted. Sections 5 and 6 apply throughout this license.
+
+2. Free versions
+
+Individuals and organizations may install and run a free version on Macs
+they own or control for personal use and for work, including commercial
+activities. Organizations may allow their staff to use it for their work.
+You may keep backup copies. These permissions have no time limit for that
+free version while you comply with this license. A future paid release
+does not turn your free version into a paid one.
+
+3. Paid versions and updates
+
+A paid version or feature requires a valid entitlement. The terms shown
+before purchase and agreed to at checkout specify the price, permitted
+users and devices, duration and included upgrades. Those terms control
+in case of a conflict with this license for that purchase. A free version
+does not entitle you to paid features or future paid releases. Enabling
+automatic updates does not authorize a purchase or a charge.
+
+4. Restrictions
+
+Without separate written permission from Mutiyim, you may not redistribute,
+sell, rent, sublicense or bundle the application, publish modified copies,
+remove rights notices, bypass license controls, or reverse engineer,
+decompile or disassemble proprietary components. You may share the official
+download link at https://github.com/mutiyim/LittleDoor/releases/latest.
+
+5. Earlier releases and third-party software
+
+LittleDoor releases through 0.7.0 were distributed under the MIT License. This
+license does not revoke or narrow rights granted under that license. The
+original notice for previously licensed material is in LittleDoor-Legacy-Notice.txt
+in the application resources and in docs/legacy-notice.txt in the repository.
+
+Third-party components remain subject to their own licenses. In particular,
+mediaremote-adapter is covered by the BSD 3-Clause License included in
+mediaremote-adapter-LICENSE.txt in the application resources.
+
+6. Legal rights, warranties and liability
+
+Nothing here limits rights that applicable law protects from contractual
+restriction, including applicable rights to make backups, study or test the
+software, or achieve interoperability. Mandatory consumer rights, remedies,
+refunds and statutory warranties remain in effect. To the extent permitted
+by law, LittleDoor is provided as available without additional warranties, and
+Mutiyim excludes liability for indirect or consequential losses. This does
+not limit any liability that cannot lawfully be limited.
+
+7. Ending use
+
+You may stop using LittleDoor at any time. If you materially breach these terms,
+Mutiyim may terminate the affected permissions subject to applicable notice
+and cure requirements. When your permission ends, stop using the affected
+version and delete copies you no longer have a right to keep. This does
+not affect separate rights described in sections 5 and 6.
