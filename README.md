@@ -1,26 +1,56 @@
-# LittleDoor for Mac
+<p align="center">
+  <img src="assets/littledoor.png" width="100%" alt="LittleDoor for Mac. Keep the call clear. Turn the music down. Adjust each app’s volume from your Mac’s notch.">
+</p>
 
-LittleDoor puts media controls, timers, notifications, a file shelf and an audio mixer around your Mac’s notch. On displays without a notch, it appears at the top center of the screen.
+<p align="center">
+  <a href="https://github.com/mutiyim/LittleDoor/releases/latest/download/LittleDoor.dmg"><img src="assets/download.svg" width="234" alt="Download for Mac"></a>
+</p>
 
-**[Download the latest release](https://github.com/mutiyim/LittleDoor/releases/latest)** · [All releases](https://github.com/mutiyim/LittleDoor/releases)
+<p align="center">
+  <strong>Apple silicon &nbsp;·&nbsp; macOS 14.2 or later</strong><br>
+  <a href="#installation">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/mutiyim/LittleDoor/releases/latest">Release notes</a> &nbsp;·&nbsp; <a href="https://github.com/mutiyim/LittleDoor/issues">Support</a>
+</p>
+
+## One little notch. A lot within reach.
+
+Hover over the notch or click to open LittleDoor. Lower the music without changing the volume of your call, mute your microphone or switch headphones. On a display without a notch, the panel opens at the top center.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="assets/shelf.png" width="100%" alt="A file shelf with four files and an AirDrop target"><br><strong>File shelf</strong><br>Drop files here, switch apps, then drag them out. Originals stay in place.</td>
+    <td width="34%" valign="top"><img src="assets/calendar.png" width="100%" alt="Calendar with a Join button for the next meeting"><br><strong>Calendar</strong><br>See what’s next and join a meeting directly from the panel.</td>
+    <td width="33%" valign="top"><img src="assets/timer.png" width="100%" alt="A five-minute countdown with pause and stop controls"><br><strong>Timer</strong><br>Start a countdown or stopwatch and check the time without leaving your work.</td>
+  </tr>
+</table>
+
+**Sharing your screen?** Turn on Presentation Mode to hide file names, event details, notifications and track information inside LittleDoor. Use a macOS Focus to silence banners from other apps.
 
 ## Installation
 
-1. Use a Mac with Apple silicon and macOS 14.2 or later.
-2. Open the latest release and download the file ending in `.dmg`.
-3. Open the disk image, drag LittleDoor to Applications and launch it from there.
-4. Choose the features you want in the setup guide. You can change permissions later in Settings.
+1. [Download the latest signed disk image](https://github.com/mutiyim/LittleDoor/releases/latest/download/LittleDoor.dmg) and open it.
+2. Drag **LittleDoor** into **Applications** and launch it from there.
+3. Choose the features you want in the setup guide. You can change them later in Settings.
 
-LittleDoor uses its own release signing certificate. Apple has not notarized this build. macOS may display a warning on first launch.
+LittleDoor signs the app and disk image with its own release certificate. This build hasn’t been notarized by Apple, so macOS may display a warning on first launch. The [release notes](https://github.com/mutiyim/LittleDoor/releases/latest) include the SHA-256 checksum for both DMG filenames.
 
-## Updates
+<details>
+<summary><strong>How do I update LittleDoor?</strong></summary>
 
-LittleDoor checks for releases daily when automatic checks are enabled. You can also choose **Check for Updates…** from the menu bar. The app verifies the downloaded application’s signature and version before replacing the installed copy.
+When automatic checks are enabled, LittleDoor checks GitHub daily. It verifies the app’s signature and version before installing an update. To check now, choose **Check for Updates…** from the LittleDoor menu bar icon.
 
-## License and support
+</details>
 
-This repository hosts official downloads, release notes and licensing information. LittleDoor’s application source code is private.
+<details>
+<summary><strong>How do I report a problem?</strong></summary>
 
-[License](LICENSE) · [Earlier license notice](docs/legacy-notice.txt) · [Report a problem](https://github.com/mutiyim/LittleDoor/issues)
+[Open an issue](https://github.com/mutiyim/LittleDoor/issues/new) with your macOS version, LittleDoor version and the steps to reproduce the problem. Remove personal information from screenshots and logs before posting.
 
-Please leave personal information out of public issues.
+</details>
+
+---
+
+<p align="center">
+  <img src="assets/crystal.png" width="68" alt="LittleDoor"><br>
+  <strong>LittleDoor for Mac</strong><br>
+  <a href="https://github.com/mutiyim/LittleDoor/releases">All releases</a> &nbsp;·&nbsp; <a href="LICENSE">License</a> &nbsp;·&nbsp; <a href="docs/legacy-notice.txt">Earlier license notice</a>
+</p>
