@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/littledoor.png" width="100%" alt="LittleDoor for Mac. Keep the call clear. Turn the music down. Adjust each app’s volume from your Mac’s notch.">
+  <img src="assets/littledoor-notch.png" width="100%" alt="LittleDoor for Mac. One little notch. A lot within reach. Grab a file, join your next meeting and adjust each app’s volume right from your Mac’s notch.">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <a href="#installation">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/mutiyim/LittleDoor/releases/latest">Release notes</a> &nbsp;·&nbsp; <a href="https://github.com/mutiyim/LittleDoor/issues">Support</a>
 </p>
 
-## One little notch. A lot within reach.
+## Inside LittleDoor
 
 Hover over the notch or click to open LittleDoor. Lower the music without changing the volume of your call, mute your microphone or switch headphones. On a display without a notch, the panel opens at the top center.
 
